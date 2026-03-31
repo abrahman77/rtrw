@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Warga - Portal Admin RT/RW</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>🏘️ RT/RW Admin</h2>
+                <button class="toggle-sidebar">☰</button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-link">
+                    <span class="icon">📊</span>
+                    <span class="text">Dashboard</span>
+                </a>
+                <a href="residents.html" class="nav-link active">
+                    <span class="icon">👥</span>
+                    <span class="text">Data Warga</span>
+                </a>
+                <a href="announcements.html" class="nav-link">
+                    <span class="icon">📢</span>
+                    <span class="text">Pengumuman</span>
+                </a>
+                <a href="finances.html" class="nav-link">
+                    <span class="icon">💰</span>
+                    <span class="text">Keuangan</span>
+                </a>
+                <a href="reports.html" class="nav-link">
+                    <span class="icon">📄</span>
+                    <span class="text">Laporan</span>
+                </a>
+                <hr>
+                <a href="#" class="nav-link">
+                    <span class="icon">⚙️</span>
+                    <span class="text">Pengaturan</span>
+                </a>
+                <a href="index.html" class="nav-link logout">
+                    <span class="icon">🚪</span>
+                    <span class="text">Keluar</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Top Bar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle">☰</button>
+                    <h1>Data Warga</h1>
+                </div>
+                <div class="topbar-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari warga...">
+                        <button>🔍</button>
+                    </div>
+                    <div class="user-menu">
+                        <span>👤 Admin User</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="content">
+                <div class="page-header">
+                    <h2>Daftar Warga RT 03/10</h2>
+                    <button class="btn btn-primary">+ Tambah Warga</button>
+                </div>
+
+                <!-- Residents Table -->
+                <div class="card">
+                    <div class="card-body">
+                        <div class="filter-bar">
+                            <select>
+                                <option>Semua Status</option>
+                                <option>Aktif</option>
+                                <option>Tidak Aktif</option>
+                            </select>
+                            <select>
+                                <option>Semua Blok</option>
+                                <option>Blok A</option>
+                                <option>Blok B</option>
+                                <option>Blok C</option>
+                            </select>
+                        </div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Nama</th>
+                                    <th>Alamat</th>
+                                    <th>No KK</th>
+                                    <th>Status</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Budi Santoso</td>
+                                    <td>Blok A No. 12</td>
+                                    <td>3328051234567890</td>
+                                    <td><span class="badge badge-success">Aktif</span></td>
+                                    <td>
+                                        <button class="btn-action edit">✏️</button>
+                                        <button class="btn-action delete">🗑️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Siti Nurhaliza</td>
+                                    <td>Blok A No. 15</td>
+                                    <td>3328051234567891</td>
+                                    <td><span class="badge badge-success">Aktif</span></td>
+                                    <td>
+                                        <button class="btn-action edit">✏️</button>
+                                        <button class="btn-action delete">🗑️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>Ahmad Wijaya</td>
+                                    <td>Blok B No. 8</td>
+                                    <td>3328051234567892</td>
+                                    <td><span class="badge badge-success">Aktif</span></td>
+                                    <td>
+                                        <button class="btn-action edit">✏️</button>
+                                        <button class="btn-action delete">🗑️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>Rina Susilawati</td>
+                                    <td>Blok B No. 10</td>
+                                    <td>3328051234567893</td>
+                                    <td><span class="badge badge-secondary">Tidak Aktif</span></td>
+                                    <td>
+                                        <button class="btn-action edit">✏️</button>
+                                        <button class="btn-action delete">🗑️</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="pagination">
+                            <button class="btn-page">&laquo;</button>
+                            <button class="btn-page active">1</button>
+                            <button class="btn-page">2</button>
+                            <button class="btn-page">3</button>
+                            <button class="btn-page">&raquo;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
